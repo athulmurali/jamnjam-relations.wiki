@@ -1,3 +1,4 @@
+```
 
   877  docker build . -t "relations-service"
   878  docker container stop $(docker container ls)
@@ -47,3 +48,7 @@
   922  history | grep 9*
   923  history | grep "[8-9]* "
 
+
+
+
+```
